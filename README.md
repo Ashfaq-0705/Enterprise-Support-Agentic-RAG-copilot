@@ -62,9 +62,7 @@ Deployment
 Observe + Improve
 ```
 
-## 3. Simple Architecture
-
-![System architecture](docs/architecture.png)
+## 3.Simple Architecture
 
 ```text
 Employee / HR User
