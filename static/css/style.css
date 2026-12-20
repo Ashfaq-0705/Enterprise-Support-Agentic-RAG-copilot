@@ -1,0 +1,9 @@
+/* HR Policy Copilot styles */
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  margin: 0;
+}
