@@ -1,7 +1,5 @@
+"""Centralised logging configuration."""
 import logging
 
-def configure_logging() -> None:
-    logging.basicConfig(
-        level=logging.INFO,
-        format="%(asctime)s | %(levelname)s | %(name)s | %(message)s",
-    )
+# TODO: configure handlers, formatters and log levels
+logger = logging.getLogger("hr_copilot")
